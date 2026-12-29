@@ -35,3 +35,18 @@ codegen/
 # buildtool cache folder
 .buildtool/
 
+# Original source datasets
+/data/raw/
+
+# Intermediate processed datasets
+/data/processed/
+
+# Generated NetCDF inventories
+/output/
+
+# Generated diagnostic figures
+/figures/
+
+# Operating system files
+.DS_Store
+Thumbs.db
