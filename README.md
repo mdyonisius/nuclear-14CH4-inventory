@@ -1,5 +1,5 @@
 # Nuclear 14CH4 Emission Inventory (2010–2025)
-
+# STILL BETA - NOT QUITE READY YET FOR PUBLIC USE, PLEASE CONTACT ME IF YOU NEED ANYTHING OR USE THE PRODUCT AT YOUR OWN RISK
 ## Documentation
 
 See [docs/](docs/) for inventory methodology, assumptions, and limitations.
