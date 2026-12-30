@@ -35,8 +35,11 @@ codegen/
 # buildtool cache folder
 .buildtool/
 
-# Original source datasets
-/data/raw/
+# Original source datasets (download separately from Zenodo)
+/data/raw/**
+!/data/raw/**/
+!/data/raw/**/.gitkeep
+!/data/raw/README.md
 
 # Intermediate processed datasets
 /data/processed/
